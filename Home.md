@@ -2,6 +2,7 @@
 Here is where we will put stuff
 
 # Design #
+## Gameplay Loop ##
 ## Character ##
 ## Enemies ##
 ## Weapon ##
@@ -12,3 +13,5 @@ Here is where we will put stuff
 
 # Art #
 ## Models ##
+# Playtests #
+
