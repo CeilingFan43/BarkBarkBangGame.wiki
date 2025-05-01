@@ -33,7 +33,8 @@ _WolfWolves_
 
 
 ### Enemy Teeth Planes
-Made enemy teeth planes to cut down on 
+To keep tri-count low but have an open jaw enemies, I made the enemy teeth as planes using Targa files as the plane textures to allow for transparency around teeth shape
+
 _Teeth Planes_
 ![EnemyTeethPlanesNoModel](https://github.com/user-attachments/assets/e7c83725-8973-4ef3-bac6-07197eb000a3)
 ![EnemyTeethFrontView](https://github.com/user-attachments/assets/7469593d-6099-4eb4-a0a3-fdf93f5bd337)
