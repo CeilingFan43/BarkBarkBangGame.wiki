@@ -32,6 +32,17 @@ _Werewolves_
 _WolfWolves_
 
 
+### Enemy Teeth Planes
+Made enemy teeth planes to cut down on 
+_Teeth Planes_
+![EnemyTeethPlanesNoModel](https://github.com/user-attachments/assets/e7c83725-8973-4ef3-bac6-07197eb000a3)
+![EnemyTeethFrontView](https://github.com/user-attachments/assets/7469593d-6099-4eb4-a0a3-fdf93f5bd337)
+![EnemyTeethSideView](https://github.com/user-attachments/assets/93ea53db-6c68-4f10-b14d-d650cdb3177d)
+
+_Teeth PNGs_
+![ROWSMALLWOLTHFOOTH](https://github.com/user-attachments/assets/ad7a98cb-d5f7-4163-be79-1ffc19349d9a)
+![wolfteethb_test_1](https://github.com/user-attachments/assets/c5d677e8-affc-47e1-97ca-fc8b7bd65bd8)
+![BIGWOLFTOOTH](https://github.com/user-attachments/assets/e986ba53-ee47-4636-98bf-fe267ada5c54)
 
 
 ## 2D Assets
