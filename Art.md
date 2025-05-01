@@ -7,15 +7,25 @@ Character and Enemy Models tri limit - 2000 tris
 
 ### Enemies Model UV Unwrap
 
-Werewolf UV Map
+_Werewolf UV Map_
 ![UVMapWerewolf](https://github.com/user-attachments/assets/39ddfa12-c3c9-4b0b-870b-3b55422c26b9)
 
-WolfWolf UV Map
+_WolfWolf UV Map_
 ![UVMapWolfWolf](https://github.com/user-attachments/assets/d5a689a5-ac0b-4508-a5f7-3f4310c43c60)
 
 
 ### Enemies Model Textures
 
+_Werewolves_
+![MidnightWerewolfTextureTurnaround](https://github.com/user-attachments/assets/a8ea186f-771c-4f83-9cbd-57cc316feffd)
+![WerewolfTextureMidnight](https://github.com/user-attachments/assets/7945328a-8db2-4635-85c8-0566d756db73)
+![OldSnowWerewolfTextureTurnaround](https://github.com/user-attachments/assets/2fff7d1e-fe2e-4b90-bfb5-f9f02f6f4cd2)
+![WerewolfTextureOldSnow](https://github.com/user-attachments/assets/7b251fb4-af95-4ca7-8db7-af1e61cd5686)
+![SnowstormWerewolfTextureTurnaround](https://github.com/user-attachments/assets/ceb0c6c2-dd0f-433e-ae4c-7d2e43133bcd)
+![WerewolfTextureSnowstorm](https://github.com/user-attachments/assets/369d0ac9-0c40-4d20-a242-e67811bf3b18)
+
+
+_WolfWolves_
 
 
 ### PlayerCharacter Model UV Unwrap
