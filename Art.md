@@ -5,6 +5,20 @@
 
 Character and Enemy Models tri limit - 2000 tris
 
+### Enemies Model UV Unwrap
+
+Werewolf UV Map
+
+WolfWolf UV Map
+
+### Enemies Model Textures
+
+### PlayerCharacter Model UV Unwrap
+
+### PlayerCharacter Model Textures
+
+
+
 ## 2D Assets
 
 512 x 512 for the texture sheet 
@@ -27,7 +41,7 @@ Character and Enemy Models tri limit - 2000 tris
 ![wolfbane 1 pixel](https://github.com/user-attachments/assets/591ddd2c-caa5-4e4f-bbad-216eedbaa3aa)
 ![wolfbane 2 pixel](https://github.com/user-attachments/assets/7d918299-f9ba-45b7-9bdb-64ea4c432eea)
 
-### Textures
+### Enviroment Textures
 ![snow 1](https://github.com/user-attachments/assets/1e944e55-0f55-4bf1-bb28-6cd18637aa74)
 ![snow 2](https://github.com/user-attachments/assets/2419cfbe-53a7-4ca5-89cf-90dfba7a0664)
 ![snow 3](https://github.com/user-attachments/assets/7e144b99-b75e-415f-9d87-9191a99ae4a2)
