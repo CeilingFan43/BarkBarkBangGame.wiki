@@ -32,12 +32,6 @@ _WolfWolves_
 
 ### PlayerCharacter Model Textures
 
-![WerewolfTextureMidnight](https://github.com/user-attachments/assets/463f528f-4995-4d10-8962-204810836098)
-![MidnightWerewolfTextureTurnaround](https://github.com/user-attachments/assets/297808ba-dc69-4afc-94b8-e999aa524f07)
-![WerewolfTextureOldSnow](https://github.com/user-attachments/assets/240b3165-4a45-4c9f-baf9-7575d9150354)
-![OldSnowWerewolfTextureTurnaround](https://github.com/user-attachments/assets/01c11119-900b-4103-8b96-aa15ece69ce4)
-![WerewolfTextureSnowstorm](https://github.com/user-attachments/assets/82af1196-ba67-4a4b-9b87-9ecf32d38154)
-![SnowstormWerewolfTextureTurnaround](https://github.com/user-attachments/assets/fae52d4b-589f-42f1-a078-8f7df64adc53)
 
 
 
