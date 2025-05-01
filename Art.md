@@ -9,6 +9,7 @@ Character and Enemy Models tri limit - 2000 tris
 
 Werewolf UV Map
 ![UVMapWerewolf](https://github.com/user-attachments/assets/39ddfa12-c3c9-4b0b-870b-3b55422c26b9)
+
 WolfWolf UV Map
 ![UVMapWolfWolf](https://github.com/user-attachments/assets/d5a689a5-ac0b-4508-a5f7-3f4310c43c60)
 
