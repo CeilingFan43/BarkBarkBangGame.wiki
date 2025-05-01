@@ -31,6 +31,8 @@ _Werewolves_
 
 _WolfWolves_
 
+![WolfwolfTextureMidnight](https://github.com/user-attachments/assets/d8cc2145-20be-426e-9bc0-91508626d397)
+
 
 ### Enemy Teeth Planes
 To keep tri-count low but have an open jaw enemies, I made the enemy teeth as planes using Targa files as the plane textures to allow for transparency around teeth shape
@@ -43,7 +45,6 @@ _Teeth Planes_
 
 _Teeth PNGs_
 ![ROWSMALLWOLTHFOOTH](https://github.com/user-attachments/assets/ad7a98cb-d5f7-4163-be79-1ffc19349d9a)
-![wolfteethb_test_1](https://github.com/user-attachments/assets/c5d677e8-affc-47e1-97ca-fc8b7bd65bd8)
 ![BIGWOLFTOOTH](https://github.com/user-attachments/assets/e986ba53-ee47-4636-98bf-fe267ada5c54)
 
 
