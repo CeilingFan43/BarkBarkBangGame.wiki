@@ -5,6 +5,10 @@
 
 Character and Enemy Models tri limit - 2000 tris
 
+### PlayerCharacter Model UV Unwrap
+
+### PlayerCharacter Model Textures
+
 ### Enemies Model UV Unwrap
 
 _Werewolf UV Map_
@@ -26,11 +30,6 @@ _Werewolves_
 
 
 _WolfWolves_
-
-
-### PlayerCharacter Model UV Unwrap
-
-### PlayerCharacter Model Textures
 
 
 
