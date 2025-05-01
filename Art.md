@@ -8,14 +8,25 @@ Character and Enemy Models tri limit - 2000 tris
 ### Enemies Model UV Unwrap
 
 Werewolf UV Map
-
+![UVMapWerewolf](https://github.com/user-attachments/assets/39ddfa12-c3c9-4b0b-870b-3b55422c26b9)
 WolfWolf UV Map
+![UVMapWolfWolf](https://github.com/user-attachments/assets/d5a689a5-ac0b-4508-a5f7-3f4310c43c60)
+
 
 ### Enemies Model Textures
+
+
 
 ### PlayerCharacter Model UV Unwrap
 
 ### PlayerCharacter Model Textures
+
+![WerewolfTextureMidnight](https://github.com/user-attachments/assets/463f528f-4995-4d10-8962-204810836098)
+![MidnightWerewolfTextureTurnaround](https://github.com/user-attachments/assets/297808ba-dc69-4afc-94b8-e999aa524f07)
+![WerewolfTextureOldSnow](https://github.com/user-attachments/assets/240b3165-4a45-4c9f-baf9-7575d9150354)
+![OldSnowWerewolfTextureTurnaround](https://github.com/user-attachments/assets/01c11119-900b-4103-8b96-aa15ece69ce4)
+![WerewolfTextureSnowstorm](https://github.com/user-attachments/assets/82af1196-ba67-4a4b-9b87-9ecf32d38154)
+![SnowstormWerewolfTextureTurnaround](https://github.com/user-attachments/assets/fae52d4b-589f-42f1-a078-8f7df64adc53)
 
 
 
@@ -27,11 +38,14 @@ WolfWolf UV Map
 
 ![turnaround full health hex codes](https://github.com/user-attachments/assets/7d42eeb7-0c17-4df4-8db4-65ba92e3a663)
 
-### Character Turnaround
+### Character Turnarounds
 
 ![turnaround_full_health](https://github.com/user-attachments/assets/656f93f1-b26e-4d13-9dd2-1659d470796a)
 ![turnaround_half_health](https://github.com/user-attachments/assets/e7d0a237-9a41-4b4d-8d92-f706db0ae68f)
 ![turnaround low health](https://github.com/user-attachments/assets/53018dec-6272-4a3a-9459-eaf10ec6795a)
+
+### Enemy Turnarounds
+
 
 ### BillBoards
 
