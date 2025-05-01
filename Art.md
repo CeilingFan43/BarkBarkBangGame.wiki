@@ -64,6 +64,8 @@ _Teeth PNGs_
 
 ### Enemy Turnarounds
 
+![TurnaroundWolfWolf](https://github.com/user-attachments/assets/ea2fa8be-4ba8-4a6a-9130-12fdb9e0444c)
+![TurnaroundWerewolf](https://github.com/user-attachments/assets/849b9363-b75f-4297-81ad-50fc0d95983f)
 
 ### BillBoards
 
