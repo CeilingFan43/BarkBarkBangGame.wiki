@@ -1,7 +1,7 @@
 # Welcome to the BarkBarkBangGame wiki!
 Here is where we will put stuff
 
-# Design #
+[# Design #] ( )
 ## Gameplay Loop ##
 ## Character ##
 ## Enemies ##
