@@ -1,6 +1,6 @@
-# Parameters and Style Guide to BarkBarkBang
+## Parameters and Style Guide to BarkBarkBang
 
-
+---------------------------------------------------------------------------------
 ## 3D Assets 
 
 ### Character and Enemy Models tri limit - 2000 tris
@@ -64,7 +64,7 @@ _Teeth PNGs_
 ![ROWSMALLWOLTHFOOTH](https://github.com/user-attachments/assets/ad7a98cb-d5f7-4163-be79-1ffc19349d9a)
 ![BIGWOLFTOOTH](https://github.com/user-attachments/assets/e986ba53-ee47-4636-98bf-fe267ada5c54)
 
-
+---------------------------------------------------------------------------------
 ## 2D Assets
 
 512 x 512 for the texture sheet 
