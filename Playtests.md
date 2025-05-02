@@ -1,4 +1,6 @@
-# Playtest 1: Thisari Dharmaratne
+# Version .01 Playtests
+
+## Playtest 1: Thisari Dharmaratne
 
 1. Describe the gameplay experience, this can include the goals, visual aesthetics, mechanics and compressibility
 
@@ -20,7 +22,9 @@ I would say the only negative experience for me was the confusion in the beginni
 
 My advice would be to include instructions in the beginning for players letting them know what certain controls do, especially if they don’t have much experience gaming and aren’t aware of WASD. Also, a brief on what the aim/goal of the game is at the beginning could really enhance the players experience. 
 
-# Playtest 2: Maddison Campbell
+
+
+## Playtest 2: Maddison Campbell
 1. Describe the gameplay experience, this can include the goals, visual aesthetics, mechanics and compressibility
 
 The player is in a dark, snowy forest. We need to collect battery boosters to stop our flashlight from dying, while also collecting plants that keep our health bar up and avoid the enemy players.
