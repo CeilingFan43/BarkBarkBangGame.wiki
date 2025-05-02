@@ -8,7 +8,7 @@
 ### Tech
 * Unity Version - 2022.1.7f1
 ### Sound
-All sound files must be saved as .mp3 or smth
+* All sound files must be saved as .mp3 or smth
 
 
 ---------------------------------------------------------------------------------
