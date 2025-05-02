@@ -12,7 +12,7 @@
 * Werewolf Textures (3 Variants)
 
 ---------------------------------------------------------------------------------
-## Interactable Assets 
+## Interactable/Item Assets 
 * (like the batterys and axe weapon and notes you can collect 
 
 ---------------------------------------------------------------------------------
