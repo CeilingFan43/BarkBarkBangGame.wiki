@@ -14,7 +14,7 @@ Weapons
 Enviroment
 
 
-## 2D Assets
+### 2D Assets
 *[PlayerCharacter](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#player-model-hex-codes)
 *[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemy-turnarounds)
 *[Enviroment]
@@ -22,8 +22,8 @@ Enviroment
 ## Gameplay Loop ##
 * [Gameplay Loop](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-Loop)
 
-## Personas ##
+## Personas
 
-## Playtests ##
+## Playtests
 
-## Vertical Slice ##
+## Vertical Slice
