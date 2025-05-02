@@ -3,7 +3,7 @@
 
 ## 3D Assets 
 
-Character and Enemy Models tri limit - 2000 tris
+### Character and Enemy Models tri limit - 2000 tris
 
 ### PlayerCharacter Model UV Unwrap 
 _PlayerCharacter Body UV_
