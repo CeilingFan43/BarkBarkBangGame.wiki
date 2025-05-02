@@ -26,5 +26,8 @@ blahblah do we have one
 
 ## Keybinds
 
-Movement - WASD 
-Attack - Left Mouse click
+* Move Forward - W
+* Move Left - A
+* Move Back - S
+* Move Right - D
+* Attack - Left Mouse click
