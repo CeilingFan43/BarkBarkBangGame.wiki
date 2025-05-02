@@ -26,7 +26,7 @@ Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, ro
 
 
 ---------------------------------------------------------------------------------
-## Project Scope
+## Project Scope ( what we get done over each semester )
 ### Semester 1
 ### Semester 2
 
