@@ -2,6 +2,9 @@
 ## Parameters and Style Guide
 
 ---------------------------------------------------------------------------------
+## Concept Development
+
+---------------------------------------------------------------------------------
 ## 3D Assets 
 
 ### Character and Enemy Models tri limit - 2000 tris
