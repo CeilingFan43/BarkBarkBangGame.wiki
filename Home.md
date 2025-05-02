@@ -13,15 +13,23 @@
 ●[Concept Development](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#concept-development)
 ●[3D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#3d-assets)
 ●[2D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#2d-assets)
+●[Effects](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#effects)
+
+## Conventions & Standards
+●[Asset Conventions](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#asset-conventions)
+●[Naming Standards](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#naming-standards)
+
+## Game Design
+●[Story](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#story)
+●[Genres and Target Audience](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#genres-and-target-audience)
+●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#personas)
+●[Project Scope](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#project-scope)
 
 ## Gameplay and Mechanics
 ●[Gameplay Loop/First 5 Minutes](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#gameplay-loop--first-5-minutes)
 ●[Mechanics](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#mechanics)
 ●[Keybinds](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#keybinds)
 ●[Easter Eggs](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#easter-eggs)
-
-## Personas
-●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Personas)
 
 ## Playtests
 ●[Alpha V.1 Playtests](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Playtests#alpha-version-1-playtests)
@@ -30,9 +38,14 @@
 ## Post Mortem
 ●[Semester 1](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Post-Mortem#semester-1)
 ●[Semester 2](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Post-Mortem#semester-2)
+●[Final Showcase/Perth Games Festival](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Post-Mortem#final-showcaseperth-games-festival)
 
-## Tech
-●[Tech](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech)
+## Tech & Bug Reports
+●[Tech/Unity Standards](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech-&-Bug-Reports#techunity-standards)
+●[Bug Report](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech-&-Bug-Reports#bug-report)
+●[Bug Tracking](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech-&-Bug-Reports#bug-tracking)
 
-## Vertical Slice
-●[Vertical Slice](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Vertical-slice)
+## UI
+●[UI Style Guide](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/UI#ui-style-guide)
+●[UI Concept Design](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/UI#ui-concept-design)
+●[UI Final Designs](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/UI#ui-final-designs)
