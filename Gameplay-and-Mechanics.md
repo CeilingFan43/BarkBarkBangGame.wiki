@@ -15,14 +15,21 @@ blabblablah
 blablah
 ### Enemies
 they will attack u
+### Enemy Spawning
+### Enemy Health
 ### Health
 something something transformation
 ### Healing
 texthere
+### Player Death
+### Enemy Death
 ### Torch Battery Life
 ඞ
 ### Battery Collection
 blahblah
+### Gameplay Duration
+### Game Start Function
+### Game End Function
 ### Replay / Save System
 blahblah do we have one
 ### Note Collection
