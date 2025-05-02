@@ -1,6 +1,7 @@
-# Alpha Version .1 Playtests
+---------------------------------------------------------------------------------
+## Alpha Version .1 Playtests
 
-## Playtest 1: Thisari Dharmaratne
+### Playtest 1: Thisari Dharmaratne
 
 1. Describe the gameplay experience, this can include the goals, visual aesthetics, mechanics and compressibility
 
@@ -24,7 +25,7 @@ My advice would be to include instructions in the beginning for players letting 
 
 
 
-## Playtest 2: Maddison Campbell
+### Playtest 2: Maddison Campbell
 1. Describe the gameplay experience, this can include the goals, visual aesthetics, mechanics and compressibility
 
 The player is in a dark, snowy forest. We need to collect battery boosters to stop our flashlight from dying, while also collecting plants that keep our health bar up and avoid the enemy players.
@@ -52,4 +53,5 @@ This concludes the first round of playtesting
 Date of Testing: 23/04 
 
 
-# Alpha Version .2 Playtests
+---------------------------------------------------------------------------------
+## Alpha Version .2 Playtests
