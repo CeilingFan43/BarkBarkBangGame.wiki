@@ -62,7 +62,7 @@ _Weapon Concepts_
 ## 3D Assets 
 
 ### Character and Enemy Models tri limit - 2000 tris
-### Textures are 512 X 512
+### UV and Textures are 512 X 512
 
 ### PlayerCharacter Model UV Unwrap 
 _PlayerCharacter Body UV_
@@ -125,7 +125,6 @@ _Teeth PNGs_
 ---------------------------------------------------------------------------------
 ## 2D Assets
 
-512 x 512 for the texture sheet 
 
 ### Player Model Hex Codes
 
@@ -136,6 +135,8 @@ _Teeth PNGs_
 ![turnaround_full_health](https://github.com/user-attachments/assets/656f93f1-b26e-4d13-9dd2-1659d470796a)
 ![turnaround_half_health](https://github.com/user-attachments/assets/e7d0a237-9a41-4b4d-8d92-f706db0ae68f)
 ![turnaround low health](https://github.com/user-attachments/assets/53018dec-6272-4a3a-9459-eaf10ec6795a)
+
+### Enemy Model Hex Codes
 
 ### Enemy Turnarounds
 
