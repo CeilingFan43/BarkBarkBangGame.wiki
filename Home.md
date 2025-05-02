@@ -1,29 +1,31 @@
-# Welcome to the BarkBarkBangGame wiki!
 
+![Official BarkBarkBang Mascot](https://github.com/user-attachments/assets/47f528da-fab2-487c-8b47-762ab0480cbf)
+
+## Welcome to the BarkBarkBangGame wiki!
+
+#Wiki Pages
+
+## Animations
+●[Rigging](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Animations#rigging)
+●[Animation](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Animations#animation)
 
 ## Art
-### Parameters and Style Guide to BarkBarkBang
+●[Style Guide](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#parameters-and-style-guide)
+●[3D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#3d-assets)
+●[2D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#2d-assets)
 
-### 3D Assets
-●[Player Character](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#playercharacter-model-uv-unwrap)
-
-●[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemies-model-uv-unwrap)
-
-●[Weapons](
-
-●[Enviroment](
-
-
-### 2D Assets
-*[PlayerCharacter](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#player-model-hex-codes)
-*[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemy-turnarounds)
-*[Enviroment]
-
-## Gameplay Loop ##
-* [Gameplay Loop](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-Loop)
+## Gameplay Loop
+●[Gameplay Loop](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-Loop)
 
 ## Personas
+●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Personas)
 
 ## Playtests
+●[Alpha V.1 Playtests](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Playtests#alpha-version-1-playtests)
+●[Alpha V.2 Playtests](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Playtests#alpha-version-2-playtests)
+
+## Tech
+●[Tech](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech)
 
 ## Vertical Slice
+●[Vertical Slice](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Vertical-slice)
