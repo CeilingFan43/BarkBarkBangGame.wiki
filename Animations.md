@@ -1,14 +1,15 @@
-# Rigging
+## Rigging
 
-## How we rigged in Maya
+### How we rigged in Maya
+blahblah blah semester 2 explanation here
 
-## Final rigs
+### Final rigs
+images eventually
 
 
+## Animation
 
-# Animation
-
-## Animations Required
+### Animations Required
 
 * Player - Walk, Run, Swing Axe, Idle, transformation, death, sunrise win state victory
 
