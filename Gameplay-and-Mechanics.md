@@ -13,6 +13,8 @@ blablah sprint move around no jump
 blabblablah
 ### Combat
 blablah
+### Enemies
+they will attack u
 ### Health
 something something transformation
 ### Healing
@@ -21,10 +23,10 @@ texthere
 ඞ
 ### Battery Collection
 blahblah
-### Replay / Save system
+### Replay / Save System
 blahblah do we have one
-### Enemies
-they will attack u
+### Note Collection
+fun lore stuff if we have time to add this mechanic
 
 
 ## Keybinds
