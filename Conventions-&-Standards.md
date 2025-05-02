@@ -1,9 +1,10 @@
 ---------------------------------------------------------------------------------
 ## Asset Conventions
 ### 2D Art
-* All textures must be 512x512
+* All textures and UVs must be 512x512
 *
 ### 3D Art
+* Player Character and Enemy models must be below 2000 tris
 * All models must be saved as .fbx when transferring to unity
 ### Tech
 * Unity Version - 2022.1.7f1
