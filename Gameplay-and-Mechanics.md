@@ -13,6 +13,8 @@ blablah sprint move around no jump
 blabblablah
 ### Combat
 blablah
+### Health
+something something transformation
 ### Healing
 texthere
 ### Torch Battery Life
@@ -31,3 +33,6 @@ blahblah do we have one
 * Move Back - S
 * Move Right - D
 * Attack - Left Mouse click
+
+
+## Easter Eggs
