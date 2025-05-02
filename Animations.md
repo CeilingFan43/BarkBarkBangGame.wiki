@@ -1,3 +1,4 @@
+---------------------------------------------------------------------------------
 ## Rigging
 
 ### How we rigged in Maya
@@ -7,6 +8,7 @@ blahblah blah semester 2 explanation here
 images eventually
 
 
+---------------------------------------------------------------------------------
 ## Animation
 
 ### Animations Made 
