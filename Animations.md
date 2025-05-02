@@ -17,5 +17,5 @@ images eventually
 
 
 
-## How we animated in Maya
+### How we animated in Maya
 
