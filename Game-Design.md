@@ -5,7 +5,8 @@ On a full moon the protag hears wolves outside, after a long winter with many st
 
 ## Genres and Target Audience
 ### Genres
-* Horror * Survival * 
+* Horror
+* Survival
 ### Target Audience
 * Survival horror fans age 1-147
 
