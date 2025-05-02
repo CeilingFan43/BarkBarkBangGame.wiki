@@ -22,5 +22,6 @@ Jane Doe/20/Barista/"It's not a phase mom"/Likes; twilight, slenderman, internet
 Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, roblox chase, mouthwashing/Doesn't like; Casual gaming, stardew valley, visual novels
 
 
-## Design Pillars 
-* 3D 3rd person (fatal frame) furry slenderman PS1 aesthetic where you kill stuff 
+## Project Scope
+### Semester 1
+### Semester 2
