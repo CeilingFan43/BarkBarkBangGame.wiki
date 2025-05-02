@@ -9,9 +9,9 @@
 
 ●[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemies-model-uv-unwrap)
 
-●[Weapons]
+●[Weapons](
 
-●[Enviroment]
+●[Enviroment](
 
 
 ### 2D Assets
