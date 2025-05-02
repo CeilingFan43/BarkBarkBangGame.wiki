@@ -15,6 +15,17 @@
 ●[2D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#2d-assets)
 ●[Effects](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#effects)
 
+## Asset List
+●[Character Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#character-assets)
+●[Enemy Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#enemy-assets)
+●[Interactable/Item Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#interactableitem-assets)
+●[Environment Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#enviroment-assets)
+●[Animation Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#animation-assets)
+●[Effect Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#effect-assets)
+●[UI Interface Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#ui-interface-assets)
+●[Sound Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Asset-List#sound-assets)
+
+
 ## Conventions & Standards
 ●[Asset Conventions](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#asset-conventions)
 ●[Naming Standards](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#naming-standards)
