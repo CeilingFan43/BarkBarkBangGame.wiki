@@ -2,13 +2,8 @@
 
 
 ## Issue Tracking Guide
-Put issue tracking template here 
+Put issue tracking template here formatted like below for the weird line thing
 
 > test
 > uhh
 > mhh
-
-more tesitng
-shdbsjhsd
-dshbbhjj
-***
