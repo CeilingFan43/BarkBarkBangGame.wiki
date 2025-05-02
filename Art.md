@@ -29,6 +29,7 @@ _PlayerCharacter Stick UV_
 
 _Werewolf UV Map_
 ![UVMapWerewolf](https://github.com/user-attachments/assets/39ddfa12-c3c9-4b0b-870b-3b55422c26b9)
+
 _WolfWolf UV Map_
 ![UVMapWolfWolf](https://github.com/user-attachments/assets/d5a689a5-ac0b-4508-a5f7-3f4310c43c60)
 
