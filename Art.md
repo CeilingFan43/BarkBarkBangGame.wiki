@@ -8,16 +8,20 @@ Character and Enemy Models tri limit - 2000 tris
 ### PlayerCharacter Model UV Unwrap 
 _PlayerCharacter Body UV_
 ![PlayerCharacterBodyUV](https://github.com/user-attachments/assets/2713631d-3f0d-4e4a-a127-e42ea9bed1e8)
+
 _PlayerCharacter Hair UV_
 ![PlayerCharacterHairUV](https://github.com/user-attachments/assets/945b673d-ca22-4fd7-9b04-e7e55fba8feb)
+
 _PlayerCharacter Stick UV_
 ![PlayerCharacterStickUV](https://github.com/user-attachments/assets/81d98ed1-2dcb-41c9-8241-aef358504339)
 
 ### PlayerCharacter Model Textures
 _PlayerCharacter Body Texture_
 ![PlayerBody texture v 1](https://github.com/user-attachments/assets/ec0f6c72-a0e8-47b8-a3b3-f861f0a9b8b9)
+
 _PlayerCharacter Hair UV_
 ![PlayerHairTexture](https://github.com/user-attachments/assets/858fa15a-d2e3-4908-a6c0-43b1d27869e0)
+
 _PlayerCharacter Stick UV_
 ![PlayerStick texture v1](https://github.com/user-attachments/assets/99bc7227-7f77-4968-8a5b-2cc513e2c989)
 
