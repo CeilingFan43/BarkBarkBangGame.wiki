@@ -37,3 +37,4 @@ they will attack u
 
 
 ## Easter Eggs
+if you walk too far you will get hit by a wolf in a car
