@@ -5,9 +5,9 @@
 ### Parameters and Style Guide to BarkBarkBang
 
 ### 3D Assets
-*[Player Character](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#playercharacter-model-uv-unwrap)
+●[Player Character](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#playercharacter-model-uv-unwrap)
 
-*[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemies-model-uv-unwrap)
+●[Enemies](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#enemies-model-uv-unwrap)
 
 Weapons
 Enviroment
