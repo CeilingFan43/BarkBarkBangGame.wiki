@@ -1,1 +1,20 @@
-A
+# Rigging
+
+## How we rigged in Maya
+
+## Final rigs
+
+
+
+# Animation
+
+## Animations Required
+
+* Player - Walk, Run, Swing Axe, Idle, transformation, death, sunrise win state victory
+
+* Enemies - Walk, Sprint, Idle, Stalking, Attack/Bite v1, Attack/Slash v2, death by attack, Sunrise win state disintegration death 
+
+
+
+## How we animated in Maya
+
