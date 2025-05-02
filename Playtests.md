@@ -1,4 +1,4 @@
-# Version .01 Playtests
+# Alpha Version .1 Playtests
 
 ## Playtest 1: Thisari Dharmaratne
 
@@ -50,3 +50,6 @@ Perhaps the suspense could be increased if the screen were a bit darker, and the
 
 This concludes the first round of playtesting 
 Date of Testing: 23/04 
+
+
+# Alpha Version .2 Playtests
