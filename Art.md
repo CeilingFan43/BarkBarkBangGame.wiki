@@ -9,7 +9,7 @@ Character and Enemy Models tri limit - 2000 tris
 
 ### PlayerCharacter Model Textures
 ![PlayerStick texture v1](https://github.com/user-attachments/assets/be2e0f38-0038-4dc3-8e7a-b5e97b440a90)
-![Uploading PlayerBody texture v.1.png…]()
+![PlayerBody texture v 1](https://github.com/user-attachments/assets/9a856d6f-927a-4576-819a-738c48907d3d)
 ![hair texture](https://github.com/user-attachments/assets/46754221-74b1-42af-8ccf-6c0c7f1f7dd8)
 
 
