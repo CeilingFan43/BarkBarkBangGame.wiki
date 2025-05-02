@@ -4,6 +4,7 @@
 ## 3D Assets 
 
 ### Character and Enemy Models tri limit - 2000 tris
+### Textures are 512 X 512
 
 ### PlayerCharacter Model UV Unwrap 
 _PlayerCharacter Body UV_
