@@ -10,6 +10,7 @@
 
 ## Art
 ●[Style Guide](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#parameters-and-style-guide)
+●[Concept Development](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#concept-development)
 ●[3D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#3d-assets)
 ●[2D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#2d-assets)
 
