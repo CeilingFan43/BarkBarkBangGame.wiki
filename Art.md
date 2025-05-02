@@ -22,6 +22,7 @@ _Werewolf Moodboard_
 ![WerewolfMoodboard](https://github.com/user-attachments/assets/83a3d3f1-bfa1-4720-9f49-aabc683ba911)
 
 _WolfWolf Moodboard_
+![WolfWolfMoodboard](https://github.com/user-attachments/assets/e2c4bee1-5a37-4b6e-bfbd-867d9f06599e)
 
 _Wolves thumbnails_
 ![WerewolfThumbnails](https://github.com/user-attachments/assets/ee44ebc9-9d89-49b5-becd-2e0c985f5e37)
@@ -52,6 +53,9 @@ _Enviroment Layout Planning_
 
 _Level Design Mockup_
 ![LevelDesignMockup](https://github.com/user-attachments/assets/575e0837-e4c9-4cac-8fca-1bde08e423e4)
+
+_Weapon Concepts_
+![WeaponConcepts](https://github.com/user-attachments/assets/c9e67fd6-70bc-41c1-87bc-198931e8d90e)
 
 
 ---------------------------------------------------------------------------------
