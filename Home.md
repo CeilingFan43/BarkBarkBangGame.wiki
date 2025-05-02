@@ -4,7 +4,7 @@
 ## Welcome to the BarkBarkBangGame wiki!
 
 
-# Wiki Pages
+# Wiki Page Links
 
 ## Animations
 ●[Rigging](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Animations#rigging)
