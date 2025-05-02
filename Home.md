@@ -25,6 +25,10 @@
 ●[Alpha V.1 Playtests](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Playtests#alpha-version-1-playtests)
 ●[Alpha V.2 Playtests](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Playtests#alpha-version-2-playtests)
 
+## Post Mortem
+●[Semester 1](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Post-Mortem#semester-1)
+●[Semester 2](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Post-Mortem#semester-2)
+
 ## Tech
 ●[Tech](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Tech)
 
