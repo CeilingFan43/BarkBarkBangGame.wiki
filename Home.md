@@ -14,8 +14,11 @@
 ●[3D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#3d-assets)
 ●[2D Assets](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Art#2d-assets)
 
-## Gameplay Loop
-●[Gameplay Loop](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-Loop)
+## Gameplay and Mechanics
+●[Gameplay Loop/First 5 Minutes](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#gameplay-loop--first-5-minutes)
+●[Mechanics](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#mechanics)
+●[Keybinds](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#keybinds)
+●[Easter Eggs](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#easter-eggs)
 
 ## Personas
 ●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Personas)
