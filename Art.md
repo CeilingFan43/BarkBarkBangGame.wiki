@@ -4,6 +4,15 @@
 ---------------------------------------------------------------------------------
 ## Concept Development
 
+### BarkBarkBang initial concepting
+
+![moodboard](https://github.com/user-attachments/assets/d475aaa4-cb0f-4ad9-bc5f-98a8d9c76672)
+![mockup](https://github.com/user-attachments/assets/ac6fed63-f239-4c0e-8c8b-46a38f55f83e)
+![mockup 3](https://github.com/user-attachments/assets/34e6940c-f7f4-44ae-9827-3bc2bccde845)
+![mockup2](https://github.com/user-attachments/assets/7e1a0034-185b-4fce-8554-4d0c794ea9d7)
+
+
+
 ### Protagonist Concept Art
 
 _Protagonist Thumbnails_
