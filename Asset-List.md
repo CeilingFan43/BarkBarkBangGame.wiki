@@ -13,11 +13,19 @@
 
 ---------------------------------------------------------------------------------
 ## Interactable/Item Assets 
-* (like the batterys and axe weapon and notes you can collect 
+* Batteries
+* Flashlight
+* Readable notes
+* Player weapon (Axe)
+* Wolfsbane 
 
 ---------------------------------------------------------------------------------
-## Enviroment Assets
-* ( models, textures, pillboards for flowers shrubs ground trees etc)
+## Environment Assets
+* Billboards (wolfsbane, trees)
+* Environment textures
+* rudimentary buildings
+* Fence
+* Batteries
 
 ---------------------------------------------------------------------------------
 ## Animation Assets
@@ -27,13 +35,13 @@
 *
 ### Enemies
 * Death animation
-*
-### Enviroment
-* tree blowing or smth
-
+* Attack animation
+### Environment
+* Billboard movement
+* Snow particle effect
 ---------------------------------------------------------------------------------
 ## Effect Assets
-* (like partical effects of snow or the wolves burning to ash in the sun))
+* particle effects of snow & the wolves burning to ash in the sun
 
 ---------------------------------------------------------------------------------
 ## UI Interface Assets
