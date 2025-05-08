@@ -131,6 +131,17 @@ _Teeth PNGs_
 ![ROWSMALLWOLTHFOOTH](https://github.com/user-attachments/assets/ad7a98cb-d5f7-4163-be79-1ffc19349d9a)
 ![BIGWOLFTOOTH](https://github.com/user-attachments/assets/e986ba53-ee47-4636-98bf-fe267ada5c54)
 
+## Weapon assets
+
+### Weapon texture
+
+![axe texture 1](https://github.com/user-attachments/assets/15ecb9fd-7437-4155-bd8e-af5c3ceb5789)
+![axe texture 2](https://github.com/user-attachments/assets/5d3a35d9-4ede-4fca-9818-8f7a05bd9c8e)
+
+### Weapon Hex Codes
+
+![weapon hex](https://github.com/user-attachments/assets/a49992c4-29b7-4f15-b516-2d8ab603f254)
+
 ---------------------------------------------------------------------------------
 ## 2D Assets
 
