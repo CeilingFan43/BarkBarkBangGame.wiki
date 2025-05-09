@@ -31,3 +31,9 @@ Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, ro
 ### Semester 1
 ### Semester 2
 
+## Pillars
+
+- 3D single player werewolf survival game
+- Dark and eerie setting
+- Environmental story telling
+
