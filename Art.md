@@ -180,6 +180,8 @@ _Teeth PNGs_
 ![snow 2](https://github.com/user-attachments/assets/2419cfbe-53a7-4ca5-89cf-90dfba7a0664)
 ![snow 3](https://github.com/user-attachments/assets/7e144b99-b75e-415f-9d87-9191a99ae4a2)
 ![snow w dirt](https://github.com/user-attachments/assets/f1c4db57-7404-4f7b-9713-c833af4ea41a)
+![ash pile](https://github.com/user-attachments/assets/ed576008-db73-479b-825a-63883e3a0772)
+
 ![blood splatter](https://github.com/user-attachments/assets/7a056d5d-e52c-49de-a8ed-f09786f0168a)
 
 
