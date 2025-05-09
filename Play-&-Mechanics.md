@@ -41,18 +41,17 @@ Player turns once if at half health, player turns again at 1/3rd health, player 
 Player walks over randomly spawning wolfsbane that automatically heal player.
 
 ### Player Death
+Player transforms into wherewolf when dead
 ### Enemy Death
+Enemies turn to ash
 ### Torch Battery Life
-ඞ
 ### Battery Collection
-blahblah
 ### Gameplay Duration
 ### Game Start Function
 ### Game End Function
 ### Replay / Save System
-blahblah do we have one
 ### Note Collection
-fun lore stuff if we have time to add this mechanic
+Players can interact with notes to garner story details.
 
 
 ---------------------------------------------------------------------------------
