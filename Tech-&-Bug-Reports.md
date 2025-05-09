@@ -62,6 +62,30 @@ N/A
 - Windows10
 
 ---------------------------------------------------------------------------------
+**The bug**
+
+Upon contact with enemies, player model floats above 
+
+**Version**
+- Ver. Alpha 0.2
+
+**To Reproduce**
+Steps to reproduce the behaviour:
+1. Go to 'play game'
+2. Click WASD to move around the scene
+4. Allow enemy to approach and attack player
+5. See player stuck over scene
+
+**Expected behaviour**
+Player would maintain gravity and return to earth
+
+**Screenshots**
+N/A
+
+**Desktop System**
+
+- Windows10
+---------------------------------------------------------------------------------
 ## Bug Tracking 
 
 ### Bug Tracking Template
@@ -78,6 +102,11 @@ N/A
 - Low urgency, mostly aesthetic which slightly impacts player visibility
 - Status: Fixed, texture settings resolved issue
 
+### Bug Report 3
+
+- Player floats above scene when taking damage
+- High urgency, stalls overall gameplay
+- Status: not resolved
 
 
 
