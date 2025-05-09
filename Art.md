@@ -84,8 +84,7 @@ _PlayerCharacter Stick UV_
 ![PlayerCharacterStickUV](https://github.com/user-attachments/assets/81d98ed1-2dcb-41c9-8241-aef358504339)
 
 ### PlayerCharacter Model Textures
-_PlayerCharacter Body Texture_
-![PlayerBody texture v 1](https://github.com/user-attachments/assets/ec0f6c72-a0e8-47b8-a3b3-f861f0a9b8b9)
+![PlayerBody texture fix](https://github.com/user-attachments/assets/ad98007b-220a-495c-882c-8e8a130b0857)
 
 _PlayerCharacter Hair UV_
 ![PlayerHairTexture](https://github.com/user-attachments/assets/858fa15a-d2e3-4908-a6c0-43b1d27869e0)
