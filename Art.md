@@ -137,6 +137,11 @@ _Teeth PNGs_
 
 ![axe texture 1](https://github.com/user-attachments/assets/15ecb9fd-7437-4155-bd8e-af5c3ceb5789)
 ![axe texture 2](https://github.com/user-attachments/assets/5d3a35d9-4ede-4fca-9818-8f7a05bd9c8e)
+### Weapon Model
+
+![image](https://github.com/user-attachments/assets/416ab64f-017b-49df-94a2-6b4191273721)
+![image 2](https://github.com/user-attachments/assets/d2ece909-3c71-4c15-83cd-eda0562465a1)
+
 
 ### Weapon Hex Codes
 
