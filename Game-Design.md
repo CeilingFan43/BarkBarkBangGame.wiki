@@ -34,6 +34,6 @@ Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, ro
 ## Pillars
 
 - 3D single player werewolf survival game
-- Dark and eerie setting
+- Dark and eerie setting with unique visuals
 - Environmental story telling
 
