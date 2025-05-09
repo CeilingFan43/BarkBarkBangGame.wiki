@@ -37,15 +37,46 @@ Player model should become wolf model, not merge with it.
 **Desktop System**
 
 - Windows10
+---------------------------------------------------------------------------------
+
+**The bug**
+
+Trees not fully visible from certain angles 
+
+**Version**
+- Ver. Alpha 0.1
+
+**To Reproduce**
+Steps to reproduce the behaviour:
+1. Go to 'play game'
+2. Click WASD to move around the scene
+4. See the trees disappear 
+
+**Expected behaviour**
+That trees visually follow the player model
+
+**Screenshots**
+N/A
+
+**Desktop System**
+- Windows10
 
 ---------------------------------------------------------------------------------
 ## Bug Tracking 
 
 ### Bug Tracking Template
 
+### Bug Report 1
+
 - Upon death, player model becomes merged with wolf model.
 - Medium Urgency, can be fixed later in development but impacts playtesting
--status: Fixed, Navmesh issues upon revising code solved the issue
+- Status: Fixed, Navmesh issues upon revising code solved the issue
+
+### Bug Report 2
+
+- Trees not fully visible from certain angles
+- Low urgency, mostly aesthetic which slightly impacts player visibility
+- Status: Fixed, texture settings resolved issue
 
 
 
