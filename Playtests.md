@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------------
-## Alpha Version .1 Playtests
+## Alpha Version .01 Playtests
 
 ### Playtest 1: Thisari Dharmaratne
 
@@ -54,4 +54,4 @@ Date of Testing: 23/04
 
 
 ---------------------------------------------------------------------------------
-## Alpha Version .2 Playtests
+## Alpha Version .02 Playtests
