@@ -32,8 +32,6 @@ The player is in a dark, snowy forest. We need to collect battery boosters to st
 
 2. While playing did you encounter any bugs or difficulties? If so, please elaborate on where and how the bug took place, including screenshots is also acceptable.
 
-2. While playing did you encounter any bugs or difficulties? If so, please elaborate on where and how the bug took place, including screenshots is also acceptable.
-
 I didn’t encounter any bugs, difficulties or glitches.
 
 3. Were there notably positive elements within the player experience? If so, please describe them.
