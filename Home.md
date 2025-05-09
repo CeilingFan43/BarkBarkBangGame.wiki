@@ -1,6 +1,6 @@
 # Welcome to the BarkBarkBangGame wiki!
-![Official BarkBarkBang Mascot](https://github.com/user-attachments/assets/47f528da-fab2-487c-8b47-762ab0480cbf)
 
+![mockup](https://github.com/user-attachments/assets/1fdabdc4-6c13-44b8-8f52-b600f1b9ed8f)
 
 # Wiki Page Links
 
