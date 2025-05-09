@@ -1,6 +1,9 @@
 ---------------------------------------------------------------------------------
 ## Parameters and Style Guide
 
+### Character and Enemy Models tri limit - 2000 tris
+### UV, billboards and Textures are 512 X 512
+
 ---------------------------------------------------------------------------------
 ## Concept Development
 
@@ -70,9 +73,6 @@ _Weapon Concepts_
 ---------------------------------------------------------------------------------
 ## 3D Assets 
 
-### Character and Enemy Models tri limit - 2000 tris
-### UV and Textures are 512 X 512
-
 ### PlayerCharacter Model UV Unwrap 
 _PlayerCharacter Body UV_
 ![PlayerCharacterBodyUV](https://github.com/user-attachments/assets/2713631d-3f0d-4e4a-a127-e42ea9bed1e8)
@@ -119,7 +119,7 @@ _WolfWolves_
 
 
 ### Enemy Teeth Planes
-To keep tri-count low but have an open jaw enemies, I made the enemy teeth as planes using Targa files as the plane textures to allow for transparency around teeth shape
+To keep tri-count low but have an open jaw enemies, enemy teeth made as planes using Targa files as the plane textures to allow for transparency around teeth shape.
 
 _Teeth Planes_
 
@@ -149,7 +149,6 @@ _Teeth PNGs_
 
 ---------------------------------------------------------------------------------
 ## 2D Assets
-
 
 ### Player Model Hex Codes
 
