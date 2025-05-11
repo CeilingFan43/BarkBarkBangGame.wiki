@@ -2,12 +2,13 @@
 ## Asset Conventions
 ### 2D Art
 * All textures and UVs must be 512x512
-* Normal textures can not have transparent backgrounds / any transparency as it glitches the model when applied in Maya.
 * Both .JPG and .PNG format is ok for textures but .PNG is preferred
+* Normal textures can not have transparent backgrounds / any transparency as it glitches the model when applied in Maya.
 
 
 ### 3D Art
 * Player Character and Enemy models must be below 2000 tris
+* Textures must be applied in Lambert format in Maya
 * All models must be saved as .fbx when transferring from maya to unity
 
 
