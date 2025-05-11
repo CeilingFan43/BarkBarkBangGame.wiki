@@ -31,18 +31,33 @@
 ---------------------------------------------------------------------------------
 ## Animation Assets
 ### Player Character
-* Sprint
-* Swing axe / attack
 * Walk
+* Sprint
+* Swing axe / Attack
+* Idle
+* Health Stage Transformations
+* Death Final Transformation
+* Sunrise Win State Victory 
+
 ### Enemies
-* Death animation
-* Attack animation
+* Walk
+* Sprint
+* Idle
+* Stalking
+* Attack/Bite V1
+* Attack/Slash V2
+* Death From Player Attack
+* Sunrise Win State Disintegration Death
+
+
 ### Environment
-* Billboard movement
-* Snow particle effect
+* Billboard Trees Swaying in Wind Movement
+
 ---------------------------------------------------------------------------------
 ## Effect Assets
-* particle effects of snow & the wolves burning to ash in the sun
+* Light Blood Splatter Particle Effect From Attacking Enemies
+* Enemy Burning/Ash Particle Effect for Sunrise Win-state 
+* Snow Particle Effect
 
 ---------------------------------------------------------------------------------
 ## UI Interface Assets
