@@ -185,6 +185,7 @@ _Teeth PNGs_
 ![ash pile](https://github.com/user-attachments/assets/ed576008-db73-479b-825a-63883e3a0772)
 ![blood splatter](https://github.com/user-attachments/assets/7a056d5d-e52c-49de-a8ed-f09786f0168a)
 ![fence texture](https://github.com/user-attachments/assets/d9720806-9fec-452c-9eb1-1b10c02e0529)
+![Screenshot 2025-05-11 220311](https://github.com/user-attachments/assets/ee2007ea-cab3-43b1-a672-47053538c390)
 
 
 ---------------------------------------------------------------------------------
