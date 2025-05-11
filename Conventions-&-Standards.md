@@ -8,6 +8,7 @@
 * All models must be saved as .fbx when transferring to unity
 ### Tech
 * Unity Version - 2022.1.7f1
+* Folders for; Materials, Textures, Scripts, Animations, Models, Prefabs and Scenes.
 ### Sound
 * All sound files must be saved as .mp3 or smth
 
