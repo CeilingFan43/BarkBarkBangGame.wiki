@@ -33,7 +33,7 @@ Player model should become wolf model, not merge with it.
 
 <img width="332" alt="Image" src="https://github.com/user-attachments/assets/33777c68-ec3e-4451-99a9-1b414c07ca2d" />
 
-.
+
 **Desktop System**
 
 - Windows10
@@ -86,6 +86,32 @@ N/A
 
 - Windows10
 ---------------------------------------------------------------------------------
+
+**The bug**
+
+Upon swapping models at half health, the new model sits vertically and remains static (doesn't rotate with camera movement)
+
+**Version**
+- Ver. Alpha 0.1
+
+**To Reproduce**
+Steps to reproduce the behaviour:
+1. Go to 'play game'
+2. Take damage and hit half health
+4. Model swaps to horizontal model
+
+**Expected behaviour**
+The new model follows the same movement method and look as the first one.
+
+**Screenshots**
+![image](https://github.com/user-attachments/assets/1a207d08-7990-4e8f-86e7-70c476cebd3e)
+
+
+**Desktop System**
+- Windows10
+
+---------------------------------------------------------------------------------
+
 ## Bug Tracking 
 
 ### Bug Tracking Template
