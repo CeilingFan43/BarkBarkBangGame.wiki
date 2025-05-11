@@ -34,7 +34,6 @@ Player model should become wolf model, not merge with it.
 <img width="332" alt="Image" src="https://github.com/user-attachments/assets/33777c68-ec3e-4451-99a9-1b414c07ca2d" />
 
 .
-
 **Desktop System**
 
 - Windows10
