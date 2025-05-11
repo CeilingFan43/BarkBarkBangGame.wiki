@@ -7,8 +7,8 @@ You awake in a thick snow covered forest, with nothing but an axe and a flashlig
 ## Genres and Target Audience
 
 ### Genres
-* Horror
-* Survival
+* Folk Horror
+* Survival Mystery
 ### Target Audience
 * Survival horror fans age 14-25
 * fans of internet horror, indie video games and female protagonists
