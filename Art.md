@@ -5,7 +5,7 @@
 ### UV, billboards and Textures are 512 X 512
 
 The tri limit and smaller texture size are required to push the more retro PS1 aesthetic for the visuals.
-All texture colour pallets will be desaturated and gloomy, aside from any blood texturing which will be a more saturated red making it stand out amongst the other more monotonous colours
+All texture colour pallets will be desaturated and gloomy, aside from any blood texturing which will be a more saturated red making it stand out against the rest of the world
 
 ---------------------------------------------------------------------------------
 ## Concept Development
