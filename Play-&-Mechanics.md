@@ -50,6 +50,7 @@ When a player collides with a battery object, the battery gets picked up and rep
 ### Gameplay Duration
 roughly 5-10 mins for the player to survive.
 ### Game Start Function
+Player health and time set, starting timer and enemy spawners. Instancing health and battery pickups.
 ### Game End Function
 'You died' screen in the case of death. 'You ran out of time' in the case of player survival.
 ### Replay / Save System
