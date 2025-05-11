@@ -23,6 +23,9 @@ WolfsbaneMoodboard
 TurnaroundWolfWolf
 LevelDesignMockup
 
+## Scripts
+PascalCase - Used for Script names Functions
+camelCase - Used for variable names within scripts
 
 ### Folders
 Folders are also probs just PascalCase , unsure if doing _ or not
