@@ -22,3 +22,8 @@ Under construction until semester 2
 
 ### How we animated in Maya
 
+---------------------------------------------------------------------------------
+
+## Particle Effect Animation
+
+ 
