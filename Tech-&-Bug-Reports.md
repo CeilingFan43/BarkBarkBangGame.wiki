@@ -2,9 +2,13 @@
 ## Tech/Unity Standards 
 
 **Unity Version - 2022.1.7f1**
+
 **Using PascalCase for script names, models. Using camelCase for local variable names in scripts**
+
 **Importing fbx files for models**
+
 **Project Structure: Assets -> Folders for Scripts, Models, Materials etc.**
+
 **Version Control standards: Ignoring Library and temp folders through gitignore.**
 **Commenting function and variable information, grouping by function.**
 
