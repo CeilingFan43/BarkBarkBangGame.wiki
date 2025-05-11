@@ -2,10 +2,11 @@
 ## Tech/Unity Standards 
 
 ### Unity Version - 2022.1.7f1
-### Like if coding stuff is PascalCase VS camelCase for 
-### file formats like 3D models must be exported as .fbx to be put into unity scene
-### Unity project asset name formatting
-### Correct process to save out stuff from unity and to open and test scene in Unity
+### Using PascalCase for script names, models. Using camelCase for local variable names in scripts
+### Importing fbx files for models
+### Project Structure: Assets -> Folders for Scripts, Models, Materials etc.
+### Version Control standards: Ignoring Library and temp folders through gitignore.
+### Commenting function and variable information, grouping by function.
 
 
 ---------------------------------------------------------------------------------
