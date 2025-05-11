@@ -23,7 +23,7 @@ WolfsbaneMoodboard
 TurnaroundWolfWolf
 LevelDesignMockup
 
-## Scripts
+### Scripts
 PascalCase - Used for Script names Functions
 camelCase - Used for variable names within scripts
 
