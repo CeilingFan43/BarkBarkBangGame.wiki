@@ -26,4 +26,4 @@ Under construction until semester 2
 
 ## Particle Effect Animation
 
- 
+### Animations Made 
