@@ -11,6 +11,7 @@ You awake in a thick snow covered forest, with nothing but an axe and a flashlig
 * Survival
 ### Target Audience
 * Survival horror fans age 14-25
+* fans of internet horror, indie video games and female protagonists
 
 ---------------------------------------------------------------------------------
 ## Personas
@@ -18,11 +19,11 @@ Below displays the two primary player demographics for the audience of BarkBarkB
 
 ### Personas one: 
 
-Jane Doe/20/Barista/"It's not a phase mom"/Likes; twilight, slenderman, internet horror, emo music, fatale frame/ doesn't like; Rpg, story based games, Happiness, casual gaming
+Jane Doe/20/Barista/"It's not a phase mom"/Likes; Twilight, Slenderman, internet horror, emo music, Fatale Frame/ doesn't like; RPG games, story based games, Happiness, casual gaming, slow burns
 
 ### Persona two: 
 
-Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, roblox chase, mouthwashing/Doesn't like; Casual gaming, stardew valley, visual novels
+Jeremy/17/Streamer & student/"Skibidi rizz"/Likes; Fortnight, Marvel Rivals, Roblox chase, Mouthwashing, Cry of Fear/Doesn't like; Casual gaming, Stardew valley, Visual novels, lore heavy games
 
 
 ---------------------------------------------------------------------------------
@@ -30,11 +31,11 @@ Jeremy/17/Streamer or student/"Skibidi rizz"/Likes; fortnight, marvel rivals, ro
 
 ### Semester 1
 
-Create a rudimentary build with all core mechanics alongside assets representative of the goal aesthetic. Test the developing game to strengthen it's player interest and enjoyment.
+Create a rudimentary build with all core mechanics alongside assets representative of the goal aesthetic. Test the developing game to strengthen it's functionality and visuals.
 
 ### Semester 2
 
-Iron out any bugs or issues and develop the visual aesthetics and design quality.
+Iron out any bugs or issues and develop the visual aesthetics, UI Design, marketing design.
 
 ## Pillars
 
