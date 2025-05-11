@@ -20,11 +20,11 @@ Below displays the two primary player demographics for the audience of BarkBarkB
 ### Personas one: 
 
 Jane Doe/20/Barista/"It's not a phase mom"/Likes; Twilight, Slenderman, internet horror, emo music, Fatale Frame/ doesn't like; RPG games, story based games, Happiness, casual gaming, slow burns
-
+![jane doe](https://github.com/user-attachments/assets/3e9ea772-aa44-409e-97df-c9b755b60718)
 ### Persona two: 
 
 Jeremy/17/Streamer & student/"Skibidi rizz"/Likes; Fortnight, Marvel Rivals, Roblox chase, Mouthwashing, Cry of Fear/Doesn't like; Casual gaming, Stardew valley, Visual novels, lore heavy games
-
+![jeremy](https://github.com/user-attachments/assets/9f09c063-0515-4ee8-898d-aa461ea6b8d1)
 
 ---------------------------------------------------------------------------------
 ## Project Scope 
