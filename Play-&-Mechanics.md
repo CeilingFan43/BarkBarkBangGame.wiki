@@ -25,7 +25,7 @@ Track players and will lunge to attack.
 
 ### Enemy Spawning
 
-Enemies randomly spawn
+Enemies randomly spawn around set spawning locations, increasing with time.
 
 ### Enemy Health
 
@@ -33,25 +33,29 @@ Enemies have three health.
 
 ### Health
 
-Player has a health bar and will transform upon damage.
-Player turns once if at half health, player turns again at 1/3rd health, player fully transforms upon death.
+Player has x health, Player transforms slightly once if at half health, player again transforms at 1/3rd health, player fully transforms upon death.
 
 ### Healing
 
-Player walks over randomly spawning wolfsbane that automatically heal player.
+Player walks over randomly spawning wolfsbane that heal the player for 20% health.
 
 ### Player Death
-Player transforms into wherewolf when dead
+Player transforms into werewolf when health reaches 0.
 ### Enemy Death
 Enemies turn to ash
 ### Torch Battery Life
+Torch has units of battery that deplete with a rate * Time.deltaTime
 ### Battery Collection
+When a player collides with a battery object, the battery gets picked up and replenishes a portion of the battery level.
 ### Gameplay Duration
+roughly 5-10 mins for the player to survive.
 ### Game Start Function
 ### Game End Function
+'You died' screen in the case of death. 'You ran out of time' in the case of player survival.
 ### Replay / Save System
+No current save system, replaying from the start when reloading or dying.
 ### Note Collection
-Players can interact with notes to garner story details.
+Players can interact with and collect notes to garner story details.
 
 
 ---------------------------------------------------------------------------------
