@@ -66,6 +66,8 @@ Players can interact with and collect notes to garner story details.
 * Move Left - A
 * Move Back - S
 * Move Right - D
+* Sprint - Shift
+* Torch - F 
 * Attack - Left Mouse click
 
 
