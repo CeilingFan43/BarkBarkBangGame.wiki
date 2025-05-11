@@ -10,6 +10,7 @@
 **Project Structure: Assets -> Folders for Scripts, Models, Materials etc.**
 
 **Version Control standards: Ignoring Library and temp folders through gitignore.**
+
 **Commenting function and variable information, grouping by function.**
 
 ---------------------------------------------------------------------------------
