@@ -7,7 +7,7 @@
 
 
 ### 3D Art
-* Player Character and Enemy models must be below 2000 tris
+* Player Character and Enemy models must be below 2200 tris
 * Textures must be applied in Lambert format in Maya
 * All models must be saved as .fbx when transferring from maya to unity
 
