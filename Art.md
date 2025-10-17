@@ -198,7 +198,7 @@ ex Codes
 
 
 ---------------------------------------------------------------------------------
-###Den Ocras concept refinement
+### Den Ocras concept refinement
 Following on from this original concept the games style pivoted with three primary style points;
 - Folk Horror
 - Eighteenth century Ireland
