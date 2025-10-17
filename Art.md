@@ -206,8 +206,11 @@ Following on from this original concept the games style pivoted with three prima
 ##2d Assets
 ##Player model
 <img width="4020" height="3735" alt="redesign anatomy" src="https://github.com/user-attachments/assets/ab38db9f-4c18-499c-91ab-0aa2641e5eff" />
+
 new design for player character based off new mood boards
+
 <img width="4020" height="3735" alt="redesign" src="https://github.com/user-attachments/assets/78de4493-6a5b-4a77-ac92-55802b942ca6" />
+
 Updated turnaround
 
 ![FH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/2e2a5224-bba8-4e05-9a39-1c30d587af3d)
