@@ -96,11 +96,6 @@ _Enviroment and Wolfsbane Moodboards_
 _Environment Thumbnails_
 ![EnviromentThumbnails](https://github.com/user-attachments/assets/b4bdee57-cd7a-4e2d-a86a-26849fdf1abb)
 
-_Enviroment Layout Planning_
-![EnviromentLayoutIdeaV3](https://github.com/user-attachments/assets/58b150ff-9df5-4de7-b79d-bb14aae4b143)
-![EnviromentLayoutIdeaV1](https://github.com/user-attachments/assets/969997af-c82e-40bf-adeb-5daaff804fdc)
-![EnviromentLayoutIdeaV2](https://github.com/user-attachments/assets/f555181a-4e89-497a-9626-2b4283a44d16)
-
 _Level Design Mockup_
 ![LevelDesignMockup](https://github.com/user-attachments/assets/575e0837-e4c9-4cac-8fca-1bde08e423e4)
 
