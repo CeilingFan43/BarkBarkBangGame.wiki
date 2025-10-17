@@ -8,6 +8,43 @@ The tri limit and smaller texture size are required to push the more retro PS1 a
 All texture colour pallets will be desaturated and gloomy, aside from any blood texturing which will be a more saturated red making it stand out against the rest of the world 
 
 Enemy design textures are more detailed in contrast with the player character and items, adding to their uncanniness when spotted in the environment. 
+---------------------------------------------------------------------------------
+### Den Ocras concept refinement
+Following on from this original concept the games style pivoted with three primary style points;
+- Folk Horror
+- Eighteenth century Ireland
+- Low Poly visuals
+##2d Assets
+##Player model
+
+![redesign](https://github.com/user-attachments/assets/7991c303-257b-40a5-b82f-c9393ff2601d)
+
+
+Updated turnaround
+
+![FH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/2e2a5224-bba8-4e05-9a39-1c30d587af3d)
+
+Full health player base texture
+
+![FH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/96a5e913-adb9-42a2-82b4-aa428b53a325)
+
+Full health texture outer layer
+
+![HH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/f71f2f5d-3eae-4d9c-b27a-3576a618a4c0)
+
+Half health player base texture
+
+![HH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/7cbed7fe-3516-4460-b262-e7b0b8f92f1c)
+
+Half health player texture outer layer
+
+![LH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/b5a2da6b-7752-4f58-8036-64917ebffff4)
+
+Low health player base texture
+
+![LH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/f6489fe1-e58a-4bf0-8091-21b5cdac5be2)
+
+Low health player outer layer
 
 
 ---------------------------------------------------------------------------------
@@ -198,42 +235,6 @@ ex Codes
 
 
 ---------------------------------------------------------------------------------
-### Den Ocras concept refinement
-Following on from this original concept the games style pivoted with three primary style points;
-- Folk Horror
-- Eighteenth century Ireland
-- Low Poly visuals
-##2d Assets
-##Player model
-
-![redesign](https://github.com/user-attachments/assets/7991c303-257b-40a5-b82f-c9393ff2601d)
-
-
-Updated turnaround
-
-![FH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/2e2a5224-bba8-4e05-9a39-1c30d587af3d)
-
-Full health player base texture
-
-![FH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/96a5e913-adb9-42a2-82b4-aa428b53a325)
-
-Full health texture outer layer
-
-![HH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/f71f2f5d-3eae-4d9c-b27a-3576a618a4c0)
-
-Half health player base texture
-
-![HH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/7cbed7fe-3516-4460-b262-e7b0b8f92f1c)
-
-Half health player texture outer layer
-
-![LH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/b5a2da6b-7752-4f58-8036-64917ebffff4)
-
-Low health player base texture
-
-![LH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/f6489fe1-e58a-4bf0-8091-21b5cdac5be2)
-
-Low health player outer layer
 
 
 ## Effects
