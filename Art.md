@@ -9,7 +9,7 @@ All texture colour pallets will be desaturated and gloomy, aside from any blood 
 
 Enemy design textures are more detailed in contrast with the player character and items, adding to their uncanniness when spotted in the environment. 
 ---------------------------------------------------------------------------------
-### Den Ocras concept refinement
+### Den Ocras Assets
 Following on from this original concept the games style pivoted with three primary style points;
 - Folk Horror
 - Eighteenth century Ireland
