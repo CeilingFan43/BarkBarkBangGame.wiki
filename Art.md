@@ -205,11 +205,9 @@ Following on from this original concept the games style pivoted with three prima
 - Low Poly visuals
 ##2d Assets
 ##Player model
-<img width="4020" height="3735" alt="redesign anatomy" src="https://github.com/user-attachments/assets/ab38db9f-4c18-499c-91ab-0aa2641e5eff" />
 
-new design for player character based off new mood boards
+![redesign](https://github.com/user-attachments/assets/7991c303-257b-40a5-b82f-c9393ff2601d)
 
-<img width="4020" height="3735" alt="redesign" src="https://github.com/user-attachments/assets/78de4493-6a5b-4a77-ac92-55802b942ca6" />
 
 Updated turnaround
 
