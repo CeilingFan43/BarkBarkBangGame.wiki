@@ -1,6 +1,7 @@
 # Welcome to the BarkBarkBangGame wiki!
 
-!<img width="635" height="900" alt="compressed version" src="https://github.com/user-attachments/assets/f889da99-7e76-4f7e-98a4-23f7bce22b39" />
+<img width="637" height="897" alt="poster with title" src="https://github.com/user-attachments/assets/26416731-fd5b-4d21-8310-45baad5c7ed2" />
+
 
 
 # Wiki Page Links
