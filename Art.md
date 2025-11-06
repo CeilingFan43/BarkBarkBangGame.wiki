@@ -20,11 +20,13 @@ Following on from this original concept the games style pivoted with three prima
 # Game Icon
 
 <img width="3000" height="3000" alt="colour icon" src="https://github.com/user-attachments/assets/8268f0f2-0fd9-4c34-b9aa-6e36bc1cd1b3" />
+
 <img width="3000" height="3000" alt="transperant icon" src="https://github.com/user-attachments/assets/da7755ea-4cd9-4ede-a9c8-2948140853bd" />
 
 # Game title
 
 <img width="4200" height="3000" alt="logo design" src="https://github.com/user-attachments/assets/627e0fa1-8c77-4de9-8e32-d281860751fd" />
+
 <img width="4200" height="3000" alt="logo design black and white" src="https://github.com/user-attachments/assets/6a3b6dba-0371-480d-88be-dad9e31fb039" />
 
 ## 2d Assets
@@ -108,6 +110,7 @@ _Werewolf 3D Model Drawover_
 
 ### Sheep concept art
 <img width="4200" height="3000" alt="live and deadstock" src="https://github.com/user-attachments/assets/9da6447b-bf27-4faa-be05-ffbe9dd84d51" />
+
 <img width="4200" height="3000" alt="live and deadstock3" src="https://github.com/user-attachments/assets/2b269f49-3828-4d28-a47b-fe6fb874b914" />
 
 ### Player concept art
@@ -120,6 +123,7 @@ _Werewolf 3D Model Drawover_
 
 _Enviroment and Wolfsbane Moodboards_
 ![EnviromentMoodboard](https://github.com/user-attachments/assets/f72ccf8b-bfd3-4268-96b4-a714f69ebc5c)
+
 ![WolfsbaneMoodboard](https://github.com/user-attachments/assets/47f855ae-88da-4691-88e8-3e91e0086908)
 
 _Environment Thumbnails_
@@ -134,16 +138,24 @@ _Weapon Concepts_
 ### Lore notes
 
 ![wolfy page 5](https://github.com/user-attachments/assets/76898392-055d-43c2-aa5d-d8076e7ae48a)
+
 ![wolfy page 2](https://github.com/user-attachments/assets/5b95bab7-efdb-4032-b625-a7cb4d71c5ba)
+
 ![wolf page 6](https://github.com/user-attachments/assets/76167c26-73d2-4ea1-9f7e-5242349af80f)
+
 <img width="2480" height="3508" alt="wolfy page7" src="https://github.com/user-attachments/assets/54dc1c5f-3e5f-4b72-a6c4-0408509d2584" />
 
 ### Letters
 ![Letter 1](https://github.com/user-attachments/assets/1c038a3f-66bb-46dd-8bad-aa799c23dcbc)
+
 ![letter 2](https://github.com/user-attachments/assets/0995ba9d-4812-435b-a600-7c740a382aab)
+
 ![letter 3](https://github.com/user-attachments/assets/02e52610-e92b-450b-b300-0977b29876ef)
+
 ![letter 4](https://github.com/user-attachments/assets/d69e072f-cdd4-4776-bbaa-ba87ef7b199a)
+
 ![letter 5](https://github.com/user-attachments/assets/1f284515-f79f-49a7-a1cf-5eb8af37d117)
+
 <img width="2250" height="2700" alt="letter from parents" src="https://github.com/user-attachments/assets/64297205-8929-4300-9d9a-ea2c5ae7dc21" />
 
 
@@ -164,10 +176,15 @@ _WolfWolf UV Map_
 
 _Werewolves_
 ![MidnightWerewolfTextureTurnaround](https://github.com/user-attachments/assets/a8ea186f-771c-4f83-9cbd-57cc316feffd)
+
 ![WerewolfTextureMidnight](https://github.com/user-attachments/assets/7945328a-8db2-4635-85c8-0566d756db73)
+
 ![OldSnowWerewolfTextureTurnaround](https://github.com/user-attachments/assets/2fff7d1e-fe2e-4b90-bfb5-f9f02f6f4cd2)
+
 ![WerewolfTextureOldSnow](https://github.com/user-attachments/assets/7b251fb4-af95-4ca7-8db7-af1e61cd5686)
+
 ![SnowstormWerewolfTextureTurnaround](https://github.com/user-attachments/assets/ceb0c6c2-dd0f-433e-ae4c-7d2e43133bcd)
+
 ![WerewolfTextureSnowstorm](https://github.com/user-attachments/assets/369d0ac9-0c40-4d20-a242-e67811bf3b18)
 
 
