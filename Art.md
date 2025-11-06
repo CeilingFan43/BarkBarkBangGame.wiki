@@ -15,14 +15,30 @@ Following on from this original concept the games style pivoted with three prima
 - Eighteenth century Ireland
 - Low Poly visuals
 
+## Marketing
+
+# Game Icon
+
+<img width="3000" height="3000" alt="colour icon" src="https://github.com/user-attachments/assets/8268f0f2-0fd9-4c34-b9aa-6e36bc1cd1b3" />
+<img width="3000" height="3000" alt="transperant icon" src="https://github.com/user-attachments/assets/da7755ea-4cd9-4ede-a9c8-2948140853bd" />
+
+# Game title
+
+<img width="4200" height="3000" alt="logo design" src="https://github.com/user-attachments/assets/627e0fa1-8c77-4de9-8e32-d281860751fd" />
+<img width="4200" height="3000" alt="logo design black and white" src="https://github.com/user-attachments/assets/6a3b6dba-0371-480d-88be-dad9e31fb039" />
+
 ## 2d Assets
+
+# Lore
+
+![second round lor pages](https://github.com/user-attachments/assets/4c62f1f4-6b87-4eb9-8bd9-d0f76c0acef3)
 
 ### Player model
 
 ![redesign](https://github.com/user-attachments/assets/7991c303-257b-40a5-b82f-c9393ff2601d)
 
 
-Updated turnaround
+# Player turnaround
 
 ![FH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/2e2a5224-bba8-4e05-9a39-1c30d587af3d)
 
@@ -47,6 +63,10 @@ Low health player base texture
 ![LH_Clothing_PlayerCharacter_UV_Map](https://github.com/user-attachments/assets/f6489fe1-e58a-4bf0-8091-21b5cdac5be2)
 
 Low health player outer layer
+
+# Map
+
+![new map no text](https://github.com/user-attachments/assets/7e75dc1a-3c4d-4b64-8165-72be4d59b417)
 
 
 ---------------------------------------------------------------------------------
@@ -86,6 +106,15 @@ _Werewolf Colour Tests_
 _Werewolf 3D Model Drawover_
 ![WerewolfDrawover](https://github.com/user-attachments/assets/09b0e67a-5059-419d-a1b5-c20b3bbef969)
 
+### Sheep concept art
+<img width="4200" height="3000" alt="live and deadstock" src="https://github.com/user-attachments/assets/9da6447b-bf27-4faa-be05-ffbe9dd84d51" />
+<img width="4200" height="3000" alt="live and deadstock3" src="https://github.com/user-attachments/assets/2b269f49-3828-4d28-a47b-fe6fb874b914" />
+
+### Player concept art
+
+![enrionment_development](https://github.com/user-attachments/assets/464c92fd-bbab-4671-8162-419098d8d00b)
+<img width="4020" height="3735" alt="redesign anatomy" src="https://github.com/user-attachments/assets/e941e574-b698-4718-8a95-b68b33046558" />
+
 
 ### Items and Environment Concepts 
 
@@ -102,29 +131,25 @@ _Level Design Mockup_
 _Weapon Concepts_
 ![WeaponConcepts](https://github.com/user-attachments/assets/c9e67fd6-70bc-41c1-87bc-198931e8d90e)
 
+### Lore notes
+
+![wolfy page 5](https://github.com/user-attachments/assets/76898392-055d-43c2-aa5d-d8076e7ae48a)
+![wolfy page 2](https://github.com/user-attachments/assets/5b95bab7-efdb-4032-b625-a7cb4d71c5ba)
+![wolf page 6](https://github.com/user-attachments/assets/76167c26-73d2-4ea1-9f7e-5242349af80f)
+<img width="2480" height="3508" alt="wolfy page7" src="https://github.com/user-attachments/assets/54dc1c5f-3e5f-4b72-a6c4-0408509d2584" />
+
+### Letters
+![Letter 1](https://github.com/user-attachments/assets/1c038a3f-66bb-46dd-8bad-aa799c23dcbc)
+![letter 2](https://github.com/user-attachments/assets/0995ba9d-4812-435b-a600-7c740a382aab)
+![letter 3](https://github.com/user-attachments/assets/02e52610-e92b-450b-b300-0977b29876ef)
+![letter 4](https://github.com/user-attachments/assets/d69e072f-cdd4-4776-bbaa-ba87ef7b199a)
+![letter 5](https://github.com/user-attachments/assets/1f284515-f79f-49a7-a1cf-5eb8af37d117)
+<img width="2250" height="2700" alt="letter from parents" src="https://github.com/user-attachments/assets/64297205-8929-4300-9d9a-ea2c5ae7dc21" />
 
 
 ---------------------------------------------------------------------------------
 ## 3D Assets 
 
-### PlayerCharacter Model UV Unwrap 
-_PlayerCharacter Body UV_
-![PlayerCharacterBodyUV](https://github.com/user-attachments/assets/2713631d-3f0d-4e4a-a127-e42ea9bed1e8)
-
-_PlayerCharacter Hair UV_
-![PlayerCharacterHairUV](https://github.com/user-attachments/assets/945b673d-ca22-4fd7-9b04-e7e55fba8feb)
-
-_PlayerCharacter Stick UV_
-![PlayerCharacterStickUV](https://github.com/user-attachments/assets/81d98ed1-2dcb-41c9-8241-aef358504339)
-
-### PlayerCharacter Model Textures
-![PlayerBody texture fix](https://github.com/user-attachments/assets/ad98007b-220a-495c-882c-8e8a130b0857)
-
-_PlayerCharacter Hair UV_
-![PlayerHairTexture](https://github.com/user-attachments/assets/858fa15a-d2e3-4908-a6c0-43b1d27869e0)
-
-_PlayerCharacter Stick UV_
-![PlayerStick texture v1](https://github.com/user-attachments/assets/99bc7227-7f77-4968-8a5b-2cc513e2c989)
 
 ### Enemies Model UV Unwrap
 
