@@ -31,7 +31,7 @@ Following on from this original concept the games style pivoted with three prima
 <img width="248" height="351" alt="letter 3 small" src="https://github.com/user-attachments/assets/cd939f95-c6b8-4656-867b-ca14fd64c4d5" />
 <img width="248" height="351" alt="letter 4 small" src="https://github.com/user-attachments/assets/a70d1b35-f22d-48f1-8646-1931f454e808" />
 <img width="248" height="351" alt="letter 5 small" src="https://github.com/user-attachments/assets/eba66b5b-8612-4796-8bdf-324f47b7721b" />
-
+<img width="248" height="351" alt="letter_from_parents" src="https://github.com/user-attachments/assets/c97280d7-d46e-477b-a772-f6d441b95230" />
 
 
 
@@ -76,7 +76,7 @@ Low health player outer layer
 
 ## Den Ocras initial concepting
 
-### Protagonist Concept Art
+### Protagonist Concept development
 
 _Protagonist Thumbnails_
 ![PlayerCharacter Thumbnails](https://github.com/user-attachments/assets/c0924499-1b2a-404e-95d7-16b9bcf01067)
@@ -86,6 +86,15 @@ _Protagonist Design Progression_
 
 _Protagonist Colour Tests_
 ![PlayerCharacter Colour Test](https://github.com/user-attachments/assets/0e7475e4-fc41-4672-854c-0a192988c8fb)
+
+## Den Ocras design pivot/revision concepting
+
+### Protagonist Concept development
+
+![redesign](https://github.com/user-attachments/assets/09ba21f5-e9ef-4a80-8602-faa3971ec085)
+![enrionment_development](https://github.com/user-attachments/assets/e9e069c1-c7ab-477f-be01-739fa0f31675)
+![transformation_new_concept](https://github.com/user-attachments/assets/c527e422-c105-42b1-b11d-9d4826717fb7)
+
 
 
 ### Enemy Concept Art
