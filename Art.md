@@ -139,28 +139,6 @@ _Level Design Mockup_
 _Weapon Concepts_
 ![WeaponConcepts](https://github.com/user-attachments/assets/c9e67fd6-70bc-41c1-87bc-198931e8d90e)
 
-### Lore notes
-
-![wolfy page 5](https://github.com/user-attachments/assets/76898392-055d-43c2-aa5d-d8076e7ae48a)
-
-![wolfy page 2](https://github.com/user-attachments/assets/5b95bab7-efdb-4032-b625-a7cb4d71c5ba)
-
-![wolf page 6](https://github.com/user-attachments/assets/76167c26-73d2-4ea1-9f7e-5242349af80f)
-
-<img width="2480" height="3508" alt="wolfy page7" src="https://github.com/user-attachments/assets/54dc1c5f-3e5f-4b72-a6c4-0408509d2584" />
-
-### Letters
-![Letter 1](https://github.com/user-attachments/assets/1c038a3f-66bb-46dd-8bad-aa799c23dcbc)
-
-![letter 2](https://github.com/user-attachments/assets/0995ba9d-4812-435b-a600-7c740a382aab)
-
-![letter 3](https://github.com/user-attachments/assets/02e52610-e92b-450b-b300-0977b29876ef)
-
-![letter 4](https://github.com/user-attachments/assets/d69e072f-cdd4-4776-bbaa-ba87ef7b199a)
-
-![letter 5](https://github.com/user-attachments/assets/1f284515-f79f-49a7-a1cf-5eb8af37d117)
-
-<img width="2250" height="2700" alt="letter from parents" src="https://github.com/user-attachments/assets/64297205-8929-4300-9d9a-ea2c5ae7dc21" />
 
 
 ---------------------------------------------------------------------------------
@@ -231,13 +209,7 @@ _Teeth PNGs_
 
 ### Player Model Hex Codes
 
-![turnaround full health hex codes](https://github.com/user-attachments/assets/7d42eeb7-0c17-4df4-8db4-65ba92e3a663)
 
-### Character Turnarounds
-
-![turnaround_full_health](https://github.com/user-attachments/assets/656f93f1-b26e-4d13-9dd2-1659d470796a)
-![turnaround_half_health](https://github.com/user-attachments/assets/e7d0a237-9a41-4b4d-8d92-f706db0ae68f)
-![turnaround low health](https://github.com/user-attachments/assets/53018dec-6272-4a3a-9459-eaf10ec6795a)
 
 ### Enemy Model H
 
