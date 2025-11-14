@@ -1,10 +1,17 @@
-# Welcome to the BarkBarkBangGame wiki!
 
-<img width="637" height="897" alt="poster with title" src="https://github.com/user-attachments/assets/26416731-fd5b-4d21-8310-45baad5c7ed2" />
+<img width="4200" height="3000" alt="logo design - black background" src="https://github.com/user-attachments/assets/f15ae998-8ada-4c76-9a44-11a6ca37bd18" />
+# Welcome to the Den Ocras wiki!
+Den Ocras is a survival horror game made by HowlStudios. We're an indie dev team comprised of five people. We aim to provide an immersive and frightening experience for players.
 
 
 
 # Wiki Page Links
+
+## Game Design
+●[Story](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#story)
+●[Genres and Target Audience](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#genres-and-target-audience)
+●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#personas)
+●[Project Scope](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#project-scope)
 
 ## Animations
 ●[Rigging](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Animations#rigging)
@@ -32,11 +39,6 @@
 ●[Asset Conventions](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#asset-conventions)
 ●[Naming Standards](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Conventions-&-Standards#naming-standards)
 
-## Game Design
-●[Story](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#story)
-●[Genres and Target Audience](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#genres-and-target-audience)
-●[Personas](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#personas)
-●[Project Scope](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Game-Design#project-scope)
 
 ## Gameplay and Mechanics
 ●[Gameplay Loop/First 5 Minutes](https://github.com/CeilingFan43/BarkBarkBangGame/wiki/Gameplay-and-Mechanics#gameplay-loop--first-5-minutes)
