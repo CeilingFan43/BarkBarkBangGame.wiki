@@ -63,7 +63,7 @@
 ## Effect Assets
 
 * Light Blood Splatter Particle Effect From Attacking Enemies
-* Enemy Burning/Ash Particle Effect for Sunrise Win-state 
+* Enemy Burning/Ash Particle Effect for Death
 * Snow Particle Effect
 
 ---------------------------------------------------------------------------------
