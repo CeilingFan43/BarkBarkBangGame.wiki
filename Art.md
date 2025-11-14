@@ -117,15 +117,10 @@ _Werewolf Colour Tests_
 _Werewolf 3D Model Drawover_
 ![WerewolfDrawover](https://github.com/user-attachments/assets/09b0e67a-5059-419d-a1b5-c20b3bbef969)
 
-### Sheep concept art
-<img width="4200" height="3000" alt="live and deadstock" src="https://github.com/user-attachments/assets/9da6447b-bf27-4faa-be05-ffbe9dd84d51" />
+### Sheep concept development
 
-<img width="4200" height="3000" alt="live and deadstock3" src="https://github.com/user-attachments/assets/2b269f49-3828-4d28-a47b-fe6fb874b914" />
-
-### Player concept art
-
-![enrionment_development](https://github.com/user-attachments/assets/464c92fd-bbab-4671-8162-419098d8d00b)
-<img width="4020" height="3735" alt="redesign anatomy" src="https://github.com/user-attachments/assets/e941e574-b698-4718-8a95-b68b33046558" />
+<img width="315" height="248" alt="SPOILER_live_and_deadstock3" src="https://github.com/user-attachments/assets/8368f2b9-45bd-4389-8625-ecb1eecc066e" />
+<img width="315" height="248" alt="live_and_deadstock" src="https://github.com/user-attachments/assets/180a0a26-3c0e-43aa-aa84-df8b3807d03d" />
 
 
 ### Items and Environment Concepts 
