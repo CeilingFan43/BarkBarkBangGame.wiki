@@ -40,7 +40,7 @@ Following on from this original concept the games style pivoted with three prima
 ![redesign](https://github.com/user-attachments/assets/7991c303-257b-40a5-b82f-c9393ff2601d)
 
 
-# Player turnaround
+### Player turnaround
 
 ![FH_Body_PlayerCharacter_Texture](https://github.com/user-attachments/assets/2e2a5224-bba8-4e05-9a39-1c30d587af3d)
 
@@ -66,7 +66,7 @@ Low health player base texture
 
 Low health player outer layer
 
-# Map
+### Map
 
 ![new map no text](https://github.com/user-attachments/assets/7e75dc1a-3c4d-4b64-8165-72be4d59b417)
 
