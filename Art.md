@@ -73,19 +73,6 @@ Low health player outer layer
 ---------------------------------------------------------------------------------
 # Concept Development
 
-## Den Ocras initial concepting
-
-### Protagonist Concept development
-
-_Protagonist Thumbnails_
-![PlayerCharacter Thumbnails](https://github.com/user-attachments/assets/c0924499-1b2a-404e-95d7-16b9bcf01067)
-
-_Protagonist Design Progression_
-![PlayerCharacter Design Progression](https://github.com/user-attachments/assets/4c9fa896-d415-4022-bbb7-70bb355dc1f7)
-
-_Protagonist Colour Tests_
-![PlayerCharacter Colour Test](https://github.com/user-attachments/assets/0e7475e4-fc41-4672-854c-0a192988c8fb)
-
 ## Den Ocras design pivot/revision concepting
 
 ### Protagonist Concept development
