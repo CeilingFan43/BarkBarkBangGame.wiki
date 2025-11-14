@@ -7,12 +7,29 @@ Font: Gabriola Regular
 
 ---------------------------------------------------------------------------------
 ## UI Concept Design
-(Logos, Menus like home, buttons for everything, options/settings, pause, death screen menu (restart or quit or main menu), save screen, Gameplay UI like health bar or stamina bar, do we have an inventory system for the torch / collectable notes?)
+
 
 
 
 
 ---------------------------------------------------------------------------------
 ## UI Final Designs
+
+## Branding
+
+### Game Title
+
+<img width="420" height="300" alt="logo design small" src="https://github.com/user-attachments/assets/f81730a4-55bd-400f-9aba-e96608062921" />
+
+
+### Game Icon
+
+<img width="300" height="300" alt="colour icon" src="https://github.com/user-attachments/assets/e57adbc1-227a-48f8-9aec-891e804769fc" />
+
+## Homescreen
+
+## In Game
+
+
 
 
