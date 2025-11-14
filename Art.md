@@ -17,13 +17,21 @@ Following on from this original concept the games style pivoted with three prima
 
 ## 2d Assets
 
-# Lore
+# Lore jorunal
 <img width="248" height="351" alt="wolfy page 2 small" src="https://github.com/user-attachments/assets/0891c4e5-0c6f-4d37-abaa-6e48ff7f8205" />
 <img width="248" height="351" alt="wolfy page 4 small" src="https://github.com/user-attachments/assets/a219c5e2-fdd1-44a1-afef-fbc76f171a4e" />
 <img width="248" height="351" alt="wolfy page 5 small" src="https://github.com/user-attachments/assets/20ba3d7b-aed8-4722-a463-241321cf850a" />
 <img width="248" height="351" alt="wolfy page7 small" src="https://github.com/user-attachments/assets/99c25edb-f68f-4834-8873-ccc0b8aec9a7" />
 <img width="248" height="351" alt="wolf page 6 small" src="https://github.com/user-attachments/assets/95a3690a-e5c1-402d-bdab-6a3ee5130aa5" />
 <img width="248" height="351" alt="wolfy page 1 small" src="https://github.com/user-attachments/assets/2e835bda-c6b0-4f22-994b-adeea674b784" />
+
+#Letters
+<img width="248" height="351" alt="Letter 1 small" src="https://github.com/user-attachments/assets/c4650a4f-414f-4879-8e3f-f8def871655e" />
+<img width="248" height="351" alt="letter 2 small" src="https://github.com/user-attachments/assets/81878765-b788-4213-bcc7-06a6901be401" />
+![Uploading letter 3
+<img width="248" height="351" alt="letter 4 small" src="https://github.com/user-attachments/assets/9f3365c1-1e34-4c77-a878-f79a8dfe5329" />
+<img width="248" height="351" alt="letter 5 small" src="https://github.com/user-attachments/assets/fff8b15f-5094-4c5c-91b3-f8d6625c5eb8" />
+ small.png…]()
 
 
 
