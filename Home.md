@@ -1,6 +1,8 @@
 
 <img width="4200" height="3000" alt="logo design - black background" src="https://github.com/user-attachments/assets/f15ae998-8ada-4c76-9a44-11a6ca37bd18" />
+
 # Welcome to the Den Ocras wiki!
+
 Den Ocras is a survival horror game made by HowlStudios. We're an indie dev team comprised of five people. We aim to provide an immersive and frightening experience for players.
 
 
