@@ -1,5 +1,5 @@
 
-![logo design - black background](https://github.com/user-attachments/assets/e35fc5fa-bcd1-486d-b2ab-eac9cccaed02)
+<img width="1050" height="750" alt="logo design" src="https://github.com/user-attachments/assets/217074fc-6fdf-4196-8e21-7048647e528d" />
 
 
 # Welcome to the Den Ocras wiki!
