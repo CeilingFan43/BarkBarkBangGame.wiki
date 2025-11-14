@@ -15,25 +15,17 @@ Following on from this original concept the games style pivoted with three prima
 - Eighteenth century Ireland
 - Low Poly visuals
 
-## Marketing
-
-# Game Icon
-
-<img width="3000" height="3000" alt="colour icon" src="https://github.com/user-attachments/assets/8268f0f2-0fd9-4c34-b9aa-6e36bc1cd1b3" />
-
-<img width="3000" height="3000" alt="transperant icon" src="https://github.com/user-attachments/assets/da7755ea-4cd9-4ede-a9c8-2948140853bd" />
-
-# Game title
-
-<img width="4200" height="3000" alt="logo design" src="https://github.com/user-attachments/assets/627e0fa1-8c77-4de9-8e32-d281860751fd" />
-
-<img width="4200" height="3000" alt="logo design black and white" src="https://github.com/user-attachments/assets/6a3b6dba-0371-480d-88be-dad9e31fb039" />
-
 ## 2d Assets
 
 # Lore
+<img width="248" height="351" alt="wolfy page 2 small" src="https://github.com/user-attachments/assets/0891c4e5-0c6f-4d37-abaa-6e48ff7f8205" />
+<img width="248" height="351" alt="wolfy page 4 small" src="https://github.com/user-attachments/assets/a219c5e2-fdd1-44a1-afef-fbc76f171a4e" />
+<img width="248" height="351" alt="wolfy page 5 small" src="https://github.com/user-attachments/assets/20ba3d7b-aed8-4722-a463-241321cf850a" />
+<img width="248" height="351" alt="wolfy page7 small" src="https://github.com/user-attachments/assets/99c25edb-f68f-4834-8873-ccc0b8aec9a7" />
+<img width="248" height="351" alt="wolf page 6 small" src="https://github.com/user-attachments/assets/95a3690a-e5c1-402d-bdab-6a3ee5130aa5" />
+<img width="248" height="351" alt="wolfy page 1 small" src="https://github.com/user-attachments/assets/2e835bda-c6b0-4f22-994b-adeea674b784" />
 
-![second round lor pages](https://github.com/user-attachments/assets/4c62f1f4-6b87-4eb9-8bd9-d0f76c0acef3)
+
 
 ### Player model
 
