@@ -224,9 +224,6 @@ ex Codes
 
 ### BillBoards
 
-![bill board one](https://github.com/user-attachments/assets/45024043-ac5b-4806-a005-3bdee20936c7)
-![bill board two](https://github.com/user-attachments/assets/ff3c9d49-761c-4d13-a028-1098e7aa140c)
-![pill boards](https://github.com/user-attachments/assets/65f19576-c610-471f-95d8-8d6f142596a0)
 ![wolfbane 1 pixel](https://github.com/user-attachments/assets/591ddd2c-caa5-4e4f-bbad-216eedbaa3aa)
 ![wolfbane 2 pixel](https://github.com/user-attachments/assets/7d918299-f9ba-45b7-9bdb-64ea4c432eea)
 
@@ -235,11 +232,25 @@ ex Codes
 ![snow 2](https://github.com/user-attachments/assets/2419cfbe-53a7-4ca5-89cf-90dfba7a0664)
 ![snow 3](https://github.com/user-attachments/assets/7e144b99-b75e-415f-9d87-9191a99ae4a2)
 ![snow w dirt](https://github.com/user-attachments/assets/f1c4db57-7404-4f7b-9713-c833af4ea41a)
-![ash pile](https://github.com/user-attachments/assets/ed576008-db73-479b-825a-63883e3a0772)
 ![blood splatter](https://github.com/user-attachments/assets/7a056d5d-e52c-49de-a8ed-f09786f0168a)
 ![FenceV3UvMap](https://github.com/user-attachments/assets/822c4c8f-7e62-408c-af94-b97e9e253783)
 ![fence texture](https://github.com/user-attachments/assets/d9720806-9fec-452c-9eb1-1b10c02e0529)
 ![Screenshot 2025-05-11 220311](https://github.com/user-attachments/assets/ee2007ea-cab3-43b1-a672-47053538c390)
+
+<img width="256" height="256" alt="blood smear 1" src="https://github.com/user-attachments/assets/cbcfa388-d600-414f-bda8-ad2c543af74b" />
+
+<img width="256" height="256" alt="blood smear 2" src="https://github.com/user-attachments/assets/d8d7738b-12cf-467c-bb05-a938fbac89df" />
+
+<img width="256" height="256" alt="blood smear 3" src="https://github.com/user-attachments/assets/26ba2ef8-c2ed-432a-9230-aacdd3e6b19f" />
+
+<img width="256" height="256" alt="blood splatter 1" src="https://github.com/user-attachments/assets/7f6df937-41a0-4df2-9109-d1f51c1e12ec" />
+
+<img width="256" height="256" alt="blood splatter 2" src="https://github.com/user-attachments/assets/66666fd1-9a51-4e20-912f-28cf2c1ae347" />
+
+<img width="256" height="256" alt="blood splatter 3" src="https://github.com/user-attachments/assets/c57eeadd-2e03-4066-82fd-61db59c93972" />
+
+<img width="256" height="256" alt="blood stain" src="https://github.com/user-attachments/assets/05fc33ec-2b35-464b-840b-9ea48286f674" />
+
 
 
 ---------------------------------------------------------------------------------
